@@ -1,0 +1,10 @@
+# Ignore IDE specific files
+/.idea/ 
+/.vscode/
+# Ignore system files
+.DS_Store
+Thumbs.db
+# Ignore Composer files
+/vendor/    
+# Ignore PHPUnit cache
+.phpunit.result.cache   
